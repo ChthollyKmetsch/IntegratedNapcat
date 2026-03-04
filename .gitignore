@@ -1,0 +1,15 @@
+# Sensitive config
+ids.py
+__pycache__/
+*.pyc
+
+# Runtime data
+data.json
+reply.json
+historyChat.json
+historyChat_*.json
+delete_history.log
+*.log
+
+# Backup folder
+bak/
